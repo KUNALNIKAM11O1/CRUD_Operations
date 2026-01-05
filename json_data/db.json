@@ -1,0 +1,40 @@
+{
+  "footballers": [
+    {
+      "name": "Cristiano",
+      "role": "Striker",
+      "goals": "956",
+      "id": 1
+    },
+    {
+      "name": "Messi",
+      "role": "Winger",
+      "goals": "841",
+      "id": 2
+    },
+    {
+      "name": "Lewa",
+      "role": "Striker",
+      "goals": "780",
+      "id": 3
+    },
+    {
+      "name": "Thomas Muller",
+      "role": "Striker",
+      "goals": "460",
+      "id": 4
+    },
+    {
+      "name": "Harry Kane",
+      "role": "Forward",
+      "goals": "459",
+      "id": 5
+    },
+    {
+      "name": "Sunil Chetri",
+      "role": "Striker",
+      "goals": "540",
+      "id": 6
+    }
+  ]
+}
